@@ -1,19 +1,41 @@
-# Introducing Gulmoviz
+# Gulmoviz | گل‌موویز
 
-![Gulmoviz logo](https://gulmoviz.net/usitea/assets/images/logos/gul-en-fa-logo.png)
+![Gulmoviz | گل‌موویز](https://gulmoviz.net/usitea/assets/images/logos/gul-en-fa-logo.png)
 
-**Gulmoviz** is a website for discovering movies and TV series and finding something you’ll enjoy watching next.
+<div dir="rtl">
 
-If a title catches your eye, you can read a review, watch the trailer, look up the cast, and check the age rating before deciding whether to watch it. Gulmoviz also covers cinema news and offers guidance on where to watch through official services.
+## معرفی گل‌موویز
 
-## What you’ll find on Gulmoviz
+**گل‌موویز (Gulmoviz)** یک وب‌سایت راهنمای فیلم و سریال برای فارسی‌زبانان و دری‌زبانان است. اگر دنبال فیلمی برای تماشا با خانواده هستید، می‌خواهید سریال تازه‌ای پیدا کنید یا دربارهٔ فیلمی که نامش را شنیده‌اید بیشتر بدانید، گل‌موویز به شما کمک می‌کند انتخاب کنید.
 
-- **Movies and TV series** to explore when you’re looking for something new to watch
-- **Reviews and trailers** to help you decide what to add to your watchlist
-- **Cast information and age ratings** to see who’s in a title and whether it’s suitable for your audience
-- **Cinema news** to keep up with what’s happening in film
-- **Official viewing guidance** to help you find where to watch a title
+در گل‌موویز می‌توانید معرفی و نقد فیلم‌ها و سریال‌ها را بخوانید، پیش‌نمایش‌ها (تریلرها) را ببینید و با بازیگران آشنا شوید. رده‌بندی سنی هم به شما کمک می‌کند پیش از تماشا بسنجید که یک فیلم یا سریال برای کودکان، نوجوانان یا تماشای خانوادگی مناسب است. همچنین می‌توانید خبرهای سینما را دنبال کنید و راهنمای دسترسی به سرویس‌های رسمی تماشا را بخوانید.
 
-[Explore Gulmoviz](https://gulmoviz.net/)
+### در گل‌موویز چه چیزهایی پیدا می‌کنید؟
 
-Thanks for checking out Gulmoviz. I’d love to hear what you look for when deciding what to watch next.
+- **معرفی فیلم‌ها و سریال‌ها** برای پیدا کردن عنوانی که به سلیقه‌تان نزدیک باشد
+- **نقد و پیش‌نمایش** برای آشنایی با فیلم یا سریال پیش از تماشا
+- **اطلاعات بازیگران** برای شناختن چهره‌های آشنا و پیدا کردن آثارشان
+- **رده‌بندی سنی** برای انتخاب آگاهانه، به‌ویژه هنگام تماشا با خانواده
+- **خبرهای سینما و راهنمای تماشای رسمی** برای دنبال کردن تازه‌های سینما و پیدا کردن سرویس‌های رسمی تماشا
+
+**تازه‌ترین دامنهٔ رسمی گل‌موویز [gulmoviz.net](https://gulmoviz.net/) است.**
+
+</div>
+
+---
+
+## About Gulmoviz
+
+**Gulmoviz** is a movie and TV guide for Persian- and Dari-speaking audiences. Whether you're picking a film for family movie night, looking for a new series, or curious about a title someone recommended, Gulmoviz helps you decide what to watch next.
+
+You can read reviews, watch trailers, and look up cast members before choosing a title. Age ratings help you decide whether a film or series is suitable for children, teens, or family viewing. You can also follow cinema news and find guidance on where to watch through official services.
+
+### What you’ll find on Gulmoviz
+
+- **Movie and TV series guides** to discover titles that match your interests
+- **Reviews and trailers** to get a feel for a title before watching
+- **Cast information** to learn who appears in a film or series
+- **Age ratings** to make informed viewing choices for your household
+- **Cinema news and official viewing guidance** to follow film news and find official viewing options
+
+**The latest official domain for Gulmoviz is [gulmoviz.net](https://gulmoviz.net/).**
