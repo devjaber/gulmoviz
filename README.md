@@ -1,8 +1,10 @@
-# Gulmoviz | گلموویز
+<img src="https://gulmoviz.net/usitea/assets/images/logos/gul-en-fa-logo.png" alt="Gulmoviz | گلموویز" width="120">
 
-![Gulmoviz | گلموویز](https://gulmoviz.net/usitea/assets/images/logos/gul-en-fa-logo.png)
+# گلموویز | Gulmoviz
 
-![Gulmoviz website | وب‌سایت گلموویز](https://gulmoviz.net/usitea/assets/images/v2/new/gul-xK8mP2nQ9rF5vY3wA6dG1hJ4lZ7cB0eR.png)
+راهنمای فیلم و سریال برای فارسی‌زبانان و دری‌زبانان | A movie and TV guide for Persian- and Dari-speaking audiences
+
+---
 
 <div dir="rtl">
 
@@ -19,8 +21,6 @@
 - **اطلاعات بازیگران** برای شناختن چهره‌های آشنا و پیدا کردن آثارشان
 - **رده‌بندی سنی** برای انتخاب آگاهانه، به‌ویژه هنگام تماشا با خانواده
 - **خبرهای سینما و راهنمای تماشای رسمی** برای دنبال کردن تازه‌های سینما و پیدا کردن سرویس‌های رسمی تماشا
-
-**تازه‌ترین دامنهٔ رسمی گلموویز [gulmoviz.net](https://gulmoviz.net/) است.**
 
 </div>
 
@@ -40,4 +40,8 @@ You can read reviews, watch trailers, and look up cast members before choosing a
 - **Age ratings** to make informed viewing choices for your household
 - **Cinema news and official viewing guidance** to follow film news and find official viewing options
 
-**The latest official domain for Gulmoviz is [gulmoviz.net](https://gulmoviz.net/).**
+---
+
+**تازه‌ترین دامنهٔ رسمی | Latest official domain** — [gulmoviz.net](https://gulmoviz.net/)
+
+![Gulmoviz | گلموویز](https://gulmoviz.net/usitea/assets/images/v2/new/gul-xK8mP2nQ9rF5vY3wA6dG1hJ4lZ7cB0eR.png)
