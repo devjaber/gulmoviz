@@ -1,6 +1,8 @@
 # Gulmoviz | گلموویز
 
-![Gulmoviz | گلموویز](https://gulmoviz.net/usitea/assets/images/logos/gul-en-fa-logo.png) 
+![Gulmoviz | گلموویز](https://gulmoviz.net/usitea/assets/images/logos/gul-en-fa-logo.png)
+
+![Gulmoviz website | وب‌سایت گلموویز](https://gulmoviz.net/usitea/assets/images/v2/new/gul-xK8mP2nQ9rF5vY3wA6dG1hJ4lZ7cB0eR.png)
 
 <div dir="rtl">
 
