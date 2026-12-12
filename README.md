@@ -1,4 +1,4 @@
-<img src="https://gulmoviz.net/usitea/assets/images/logos/gul-en-fa-logo.png" alt="Gulmoviz | گلموویز" width="120">
+<img src="https://gulmoviz.net/usitea/assets/images/logos/gul-en-fa-logo.png" alt="Gulmoviz | گلموویز" width="220">
 
 # گلموویز | Gulmoviz
 
